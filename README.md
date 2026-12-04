@@ -1,9 +1,3 @@
-<p align="center">
-  <a href="https://sorenthedev.indevs.in">
-    <img src="https://sorenthedev.indevs.in/api/cards/banner?username=developer51709" width="100%" alt="Soren — Full-stack Developer · Automations & Infrastructure Engineer" />
-  </a>
-</p>
-
 ## About Me
 I'm a full-stack developer who enjoys building reliable systems, modern dashboards, and Discord bots with a focus on clean design and a great user experience. I work across automation tools, bot infrastructure, and full-stack applications — always aiming to make things stable, intuitive, and enjoyable to use.
 
@@ -16,7 +10,7 @@ I'm a full-stack developer who enjoys building reliable systems, modern dashboar
 ---
 
 <p align="center">
-  <a href="https://niko.sryze.cc/team/soren.xd"><img src="https://dash.niko.sryze.cc/staff/1052690741874401360/card.svg" /></a>
+  <a href="https://nikobot.cc/team/soren.xd"><img src="https://dash.nikobot.cc/staff/1052690741874401360/card.svg" /></a>
 </p>
 
 <p align="center">
