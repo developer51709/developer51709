@@ -1,20 +1,58 @@
-## About Me
-I'm a full-stack developer who enjoys building reliable systems, modern dashboards, and Discord bots with a focus on clean design and a great user experience. I work across automation tools, bot infrastructure, and full-stack applications — always aiming to make things stable, intuitive, and enjoyable to use.
+<!-- nyxen:readme:start -->
+<div align="center">
 
-## Contact
-**E-mail:** sorenthedev@gmail.com  
-**Phone:** +1 (762) 435-4135  
-**Discord:** `itz.nyxen`  
-<sub>I usually respond <b>quickest on Discord</b></sub>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://nyxen.dev/api/readme/hero?theme=dark">
+  <img src="https://nyxen.dev/api/readme/hero?theme=light" width="100%" alt="Hi, I'm Nyxen">
+</picture>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://nyxen.dev/api/readme/about?theme=dark">
+  <img src="https://nyxen.dev/api/readme/about?theme=light" width="100%" alt="About me">
+</picture>
 
-<p align="center">
-  <a href="https://nikobot.cc/team/itz.nyxen"><img src="https://dash.nikobot.cc/staff/1052690741874401360/card.svg" /></a>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://nyxen.dev/api/readme/stack?theme=dark">
+  <img src="https://nyxen.dev/api/readme/stack?theme=light" width="100%" alt="Tech stack">
+</picture>
 
-<p align="center">
-  <sub>
-    <a href="https://nyxen.dev">🌐 Website</a> · <a href="https://github.com/developer51709/developer51709/tree/d4aac28a12da5eb7afdb61b256d5674d24783e23/public_keys">🔐 Public Keys</a> · <a href="https://github.com/developer51709?tab=followers">⭐ Follow</a>
-  </sub>
-</p>
+<a href="https://github.com/developer51709/Niko"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://nyxen.dev/api/readme/project?i=0&theme=dark">
+  <img src="https://nyxen.dev/api/readme/project?i=0&theme=light" width="49%" alt="Niko">
+</picture></a>&nbsp;<a href="https://github.com/developer51709/Installing-Linux-on-HP-Chromebook-14-G3"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://nyxen.dev/api/readme/project?i=1&theme=dark">
+  <img src="https://nyxen.dev/api/readme/project?i=1&theme=light" width="49%" alt="Installing-Linux-on-HP-Chromebook-14-G3">
+</picture></a>
+
+<a href="https://github.com/developer51709/AetherAI"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://nyxen.dev/api/readme/project?i=2&theme=dark">
+  <img src="https://nyxen.dev/api/readme/project?i=2&theme=light" width="49%" alt="AetherAI">
+</picture></a>&nbsp;<a href="https://github.com/developer51709/Astra-AI"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://nyxen.dev/api/readme/project?i=3&theme=dark">
+  <img src="https://nyxen.dev/api/readme/project?i=3&theme=light" width="49%" alt="Astra-AI">
+</picture></a>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://nyxen.dev/api/readme/stats?theme=dark">
+  <img src="https://nyxen.dev/api/readme/stats?theme=light" width="100%" alt="GitHub activity">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://nyxen.dev/api/readme/streak?theme=dark">
+  <img src="https://nyxen.dev/api/readme/streak?theme=light" width="100%" alt="Streak">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://nyxen.dev/api/readme/wave?theme=dark">
+  <img src="https://nyxen.dev/api/readme/wave?theme=light" width="100%" alt="">
+</picture>
+
+<a href="https://github.com/developer51709?tab=repositories"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://nyxen.dev/api/readme/button?i=0&theme=dark">
+  <img src="https://nyxen.dev/api/readme/button?i=0&theme=light" width="auto" alt="All repositories">
+</picture></a>
+
+<sub>Live cards from <a href="https://nyxen.dev">nyxen.dev</a>. The look follows the GitHub light or dark theme.</sub>
+
+</div>
+<!-- nyxen:readme:end -->
