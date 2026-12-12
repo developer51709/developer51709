@@ -5,6 +5,8 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://nyxen.dev/api/readme/hero?theme=dark"><img src="https://nyxen.dev/api/readme/hero?theme=light" width="100%" alt="Hi, I'm Nyxen"></picture>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://nyxen.dev/api/readme/socials?theme=dark"><img src="https://nyxen.dev/api/readme/socials?theme=light" width="100%" alt="Links"></picture>
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://nyxen.dev/api/readme/about?theme=dark"><img src="https://nyxen.dev/api/readme/about?theme=light" width="100%" alt="About me"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://nyxen.dev/api/readme/stack?theme=dark"><img src="https://nyxen.dev/api/readme/stack?theme=light" width="100%" alt="Tech stack"></picture>
