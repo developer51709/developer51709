@@ -5,7 +5,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://nyxen.dev/api/readme/hero?theme=dark"><img src="https://nyxen.dev/api/readme/hero?theme=light" width="100%" alt="Hi, I'm Nyxen"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://nyxen.dev/api/readme/socials?theme=dark"><img src="https://nyxen.dev/api/readme/socials?theme=light" width="100%" alt="Links"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://nyxen.dev/api/readme/link-cap?side=l&theme=dark"><img src="https://nyxen.dev/api/readme/link-cap?side=l&theme=light" width="41.378%" alt=""></picture><a href="https://nyxen.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="https://nyxen.dev/api/readme/social?i=0&card=1&theme=dark"><img src="https://nyxen.dev/api/readme/social?i=0&card=1&theme=light" width="17.243%" alt="Website"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="https://nyxen.dev/api/readme/link-cap?side=r&theme=dark"><img src="https://nyxen.dev/api/readme/link-cap?side=r&theme=light" width="41.378%" alt=""></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://nyxen.dev/api/readme/about?theme=dark"><img src="https://nyxen.dev/api/readme/about?theme=light" width="100%" alt="About me"></picture>
 
